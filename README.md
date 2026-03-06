@@ -5,7 +5,7 @@ nuevo modelo de IA desentralizada
 # MANIFIESTO: ARQUITECTURA DE INTELIGENCIA DESCENTRALIZADA
 ## **PROYECTO EINSTEIN**
 
-**AUTOR:** `[Tu ID Único / Genio Creador]`  
+**AUTOR:** Phermidex / Hermides Medina  
 **FECHA:** 5 de marzo de 2026  
 **ESTADO:** Protocolo de Arquitectura Superior
 
